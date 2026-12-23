@@ -1,10 +1,12 @@
 # Learn pandas · Start here
 
-**Your first session takes five minutes.** You only need Python lists and variables. Leave the other folders closed for now.
+**Start with a story about two pens and three notebooks.** You can read the first example without writing any code.
 
-1. Open `D:\Pandas` in Windows File Explorer. Double-click **Start Lab.cmd** and keep its window open.
-2. The browser opens [START_HERE.ipynb](START_HERE.ipynb). Click the first code box and press **Shift + Enter**. Look for the number **5**.
-3. Follow the two remaining steps on that page. Change one number and rerun the two boxes. When you can point to a row and a column, you’re done for today.
+1. Open `D:\Pandas` in Windows File Explorer. Double-click **Start Lab.cmd** and leave its window open.
+2. The browser opens [START_HERE.ipynb](START_HERE.ipynb). Read the little table at the top. Can you find the number of notebooks?
+3. Follow the link to 01 when you can read a row and a column. If you want to try the code first, the warm-up walks you through it.
+
+**In every lesson**, read the short example at the top first. It shows what the numbers mean. When you want to practice, follow the code one box at a time.
 
 Already studying? **[Find your next lesson on the roadmap](guide/ROADMAP.ipynb)**. Run the first code cell there to see which exercise to pick up next.
 
