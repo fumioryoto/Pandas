@@ -42,7 +42,8 @@ if __name__ == "__main__":
             if args.from_lesson <= int(path.name[:2]) <= args.through:
                 total += run(path, args.save_solutions)
                 number += 1
-    if args.from_lesson == 1 and (ROOT / "START_HERE.ipynb").exists():
-        run(ROOT / "START_HERE.ipynb", False)
-        number += 1
+    if args.from_lesson == 1:
+        for page in (ROOT / "START_HERE.ipynb", ROOT / "guide" / "ROADMAP.ipynb"):
+            run(page, False)
+            number += 1
     print(f"Passed {number} notebooks and {total} exercise cells.")

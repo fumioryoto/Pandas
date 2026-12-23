@@ -3,5 +3,6 @@
 __pycache__/
 outputs/*
 !outputs/README.md
-data/large/
+data/large/*
+!data/large/sales_12003.csv
 *.log

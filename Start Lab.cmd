@@ -16,7 +16,7 @@ if errorlevel 1 goto failed
 if not exist "data\large\sales_12003.csv" ".venv\Scripts\python.exe" tools\make_data.py --rows 12003
 if errorlevel 1 goto failed
 echo Keep this window open while learning. Save your work and press Ctrl+C here to stop.
-".venv\Scripts\python.exe" -m jupyterlab --ServerApp.default_url=/lab/tree/START_HERE.ipynb --ServerApp.ip=127.0.0.1
+".venv\Scripts\python.exe" -m jupyterlab --LabApp.default_url=/lab/tree/START_HERE.ipynb --ServerApp.ip=127.0.0.1
 if errorlevel 1 goto failed
 exit /b 0
 :failed
