@@ -1,0 +1,13 @@
+order_id,city,qty,price,date,status
+A01, dhaka ,2,BDT 80,2025-01-01,Paid
+A01, dhaka ,2,BDT 80,2025-01-01,Paid
+A02,SYLHET,1,BDT 15,2025-01-02,paid 
+A03,,3,BDT 35,2025-01-02,PAID
+A04,Khulna,two,BDT 55,2025-01-04,Paid
+A05,Dhaka,2,?,2025-01-05,Paid
+A06,Dhaka,-1,BDT 120,2025-01-06,Paid
+A07,sylhet,1,"BDT 1,200",2025-01-07,Paid
+A08,dhaka,2,BDT 45,2025-02-30,Paid
+A09,Khulna,2,BDT 10,2025-01-09,Cancelled
+A10,Rajshahi,1,BDT 150,2025-01-10,Paid
+A11,Dhaka,,BDT 15,2025-01-11,Paid

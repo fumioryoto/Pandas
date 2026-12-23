@@ -1,0 +1,7 @@
+.venv/
+.ipynb_checkpoints/
+__pycache__/
+outputs/*
+!outputs/README.md
+data/large/
+*.log

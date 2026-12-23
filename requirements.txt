@@ -1,0 +1,10 @@
+pandas==3.1.2
+numpy==2.5.5
+matplotlib==3.11.2
+openpyxl==3.1.5
+pyarrow==27.0.0
+duckdb==1.5.6
+jupyterlab==4.7.0
+ipykernel==7.4.0
+nbclient==0.11.0
+nbformat==5.11.1

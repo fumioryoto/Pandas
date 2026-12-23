@@ -1,0 +1,10 @@
+product_id,product,category,unit_price
+P01,Notebook,Paper,80
+P02,Pen,Writing,15
+P03,Sketchbook,Paper,150
+P04,Pencil,Writing,10
+P05,Ruler,Tools,35
+P06,Marker,Writing,55
+P07,Folder,Paper,45
+P08,Scissors,Tools,120
+P09,Glue,Tools,60
